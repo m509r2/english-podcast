@@ -105,5 +105,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_009_2026-11-28.mp3</guid>
     <itunes:duration>515</itunes:duration>
   </item>
+
+  <item>
+    <title>السفر والمطار</title>
+    <description>في هذه الحلقة تتعلم أهم الجمل في المطار باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Sun, 29 Nov 2026 12:04:53 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_010_2026-11-29.mp3" length="4278572" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_010_2026-11-29.mp3</guid>
+    <itunes:duration>534</itunes:duration>
+  </item>
 </channel>
 </rss>
