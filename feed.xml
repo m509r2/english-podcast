@@ -123,5 +123,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_011_2026-11-30.mp3</guid>
     <itunes:duration>499</itunes:duration>
   </item>
+
+  <item>
+    <title>في المكتب</title>
+    <description>في هذه الحلقة تتعلم جملاً تستخدمها كل يوم في العمل والمكتب باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Tue, 01 Dec 2026 21:16:50 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_012_2026-12-01.mp3" length="4061420" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_012_2026-12-01.mp3</guid>
+    <itunes:duration>507</itunes:duration>
+  </item>
 </channel>
 </rss>
