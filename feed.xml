@@ -132,5 +132,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_012_2026-12-01.mp3</guid>
     <itunes:duration>507</itunes:duration>
   </item>
+
+  <item>
+    <title>المكالمات الهاتفية</title>
+    <description>في هذه الحلقة تتعلم كيف تتحدث على الهاتف باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Wed, 02 Dec 2026 03:39:46 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_013_2026-12-02.mp3" length="4242284" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_013_2026-12-02.mp3</guid>
+    <itunes:duration>530</itunes:duration>
+  </item>
 </channel>
 </rss>
