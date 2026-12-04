@@ -150,5 +150,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_014_2026-12-03.mp3</guid>
     <itunes:duration>530</itunes:duration>
   </item>
+
+  <item>
+    <title>الطعام والطبخ</title>
+    <description>في هذه الحلقة تتعلم كلمات وجملاً عن الطعام والطبخ باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Fri, 04 Dec 2026 04:27:04 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_015_2026-12-04.mp3" length="3936236" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_015_2026-12-04.mp3</guid>
+    <itunes:duration>491</itunes:duration>
+  </item>
 </channel>
 </rss>
