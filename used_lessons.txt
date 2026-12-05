@@ -13,3 +13,4 @@ office
 phone-calls
 hobbies
 cooking
+education

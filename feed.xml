@@ -159,5 +159,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_015_2026-12-04.mp3</guid>
     <itunes:duration>491</itunes:duration>
   </item>
+
+  <item>
+    <title>التعليم والتعلم</title>
+    <description>في هذه الحلقة تتعلم جملاً عن الدراسة والتعلم في المدرسة والجامعة باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Sat, 05 Dec 2026 12:06:07 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_016_2026-12-05.mp3" length="4185260" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_016_2026-12-05.mp3</guid>
+    <itunes:duration>523</itunes:duration>
+  </item>
 </channel>
 </rss>
