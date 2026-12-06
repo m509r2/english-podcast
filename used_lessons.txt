@@ -14,3 +14,4 @@ phone-calls
 hobbies
 cooking
 education
+colors
