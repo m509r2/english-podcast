@@ -177,5 +177,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_017_2026-12-06.mp3</guid>
     <itunes:duration>495</itunes:duration>
   </item>
+
+  <item>
+    <title>الأيام والشهور والتواريخ</title>
+    <description>في هذه الحلقة تتعلم كيف تتحدث عن الأيام والشهور والتواريخ باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Mon, 07 Dec 2026 13:38:53 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_018_2026-12-07.mp3" length="3953708" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_018_2026-12-07.mp3</guid>
+    <itunes:duration>494</itunes:duration>
+  </item>
 </channel>
 </rss>
