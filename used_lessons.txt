@@ -16,3 +16,4 @@ cooking
 education
 colors
 dates
+hotel
