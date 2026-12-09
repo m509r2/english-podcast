@@ -195,5 +195,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_019_2026-12-08.mp3</guid>
     <itunes:duration>534</itunes:duration>
   </item>
+
+  <item>
+    <title>حالات الطوارئ</title>
+    <description>في هذه الحلقة تتعلم جملاً مهمة جداً لحالات الطوارئ باللغة الإنجليزية. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Wed, 09 Dec 2026 16:54:42 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_020_2026-12-09.mp3" length="4164140" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_020_2026-12-09.mp3</guid>
+    <itunes:duration>520</itunes:duration>
+  </item>
 </channel>
 </rss>

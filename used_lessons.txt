@@ -17,3 +17,4 @@ education
 colors
 dates
 hotel
+emergencies
