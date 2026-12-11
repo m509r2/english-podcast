@@ -19,3 +19,4 @@ dates
 hotel
 emergencies
 transportation
+feelings

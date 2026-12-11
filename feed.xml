@@ -213,5 +213,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_021_2026-12-10.mp3</guid>
     <itunes:duration>522</itunes:duration>
   </item>
+
+  <item>
+    <title>المشاعر والأحاسيس</title>
+    <description>في هذه الحلقة تتعلم كيف تعبر عن مشاعرك باللغة الإنجليزية: الفرح والحزن والتعب والحماس. كلمات مهمة، وست جمل عملية، وحوار حقيقي، واختبار قصير.</description>
+    <pubDate>Fri, 11 Dec 2026 03:41:36 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_022_2026-12-11.mp3" length="4153388" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_022_2026-12-11.mp3</guid>
+    <itunes:duration>519</itunes:duration>
+  </item>
 </channel>
 </rss>
