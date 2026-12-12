@@ -20,3 +20,4 @@ hotel
 emergencies
 transportation
 feelings
+confirm-what-you-heard

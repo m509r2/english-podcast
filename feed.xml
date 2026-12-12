@@ -222,5 +222,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_022_2026-12-11.mp3</guid>
     <itunes:duration>519</itunes:duration>
   </item>
+
+  <item>
+    <title>التأكد مما سمعت</title>
+    <description>تَعَلَّمْ أَنْ تَطْلُبَ إِعَادَةَ جُزْءٍ مِنَ الْكَلَامِ، وَتَتَأَكَّدَ مِنْ رَقْمٍ أَوِ اسْمٍ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Sat, 12 Dec 2026 18:24:05 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_023_2026-12-12.mp3" length="3704876" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_023_2026-12-12.mp3</guid>
+    <itunes:duration>463</itunes:duration>
+  </item>
 </channel>
 </rss>
