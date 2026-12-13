@@ -231,5 +231,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_023_2026-12-12.mp3</guid>
     <itunes:duration>463</itunes:duration>
   </item>
+
+  <item>
+    <title>إرجاع مشتريات</title>
+    <description>تَعَلَّمْ أَنْ تُرْجِعَ شَيْئًا اشْتَرَيْتَهُ، أَوْ تَطْلُبَ اسْتِبْدَالَهُ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Sun, 13 Dec 2026 02:08:22 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_024_2026-12-13.mp3" length="3613292" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_024_2026-12-13.mp3</guid>
+    <itunes:duration>451</itunes:duration>
+  </item>
 </channel>
 </rss>
