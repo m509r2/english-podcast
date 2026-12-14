@@ -240,5 +240,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_024_2026-12-13.mp3</guid>
     <itunes:duration>451</itunes:duration>
   </item>
+
+  <item>
+    <title>التعرف على جار جديد</title>
+    <description>تَعَلَّمْ أَنْ تَفْتَحَ حَدِيثًا قَصِيرًا مَعَ جَارٍ جَدِيدٍ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Mon, 14 Dec 2026 02:03:38 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_025_2026-12-14.mp3" length="3651884" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_025_2026-12-14.mp3</guid>
+    <itunes:duration>456</itunes:duration>
+  </item>
 </channel>
 </rss>
