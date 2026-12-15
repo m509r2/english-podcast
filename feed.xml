@@ -249,5 +249,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_025_2026-12-14.mp3</guid>
     <itunes:duration>456</itunes:duration>
   </item>
+
+  <item>
+    <title>ترتيب زيارة للصيانة</title>
+    <description>تَعَلَّمْ أَنْ تَصِفَ عُطْلًا فِي الْمَنْزِلِ، وَتُحَدِّدَ مَوْعِدًا لِإِصْلَاحِهِ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Tue, 15 Dec 2026 02:49:14 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_026_2026-12-15.mp3" length="3768236" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_026_2026-12-15.mp3</guid>
+    <itunes:duration>470</itunes:duration>
+  </item>
 </channel>
 </rss>
