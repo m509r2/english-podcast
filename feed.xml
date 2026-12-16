@@ -258,5 +258,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_026_2026-12-15.mp3</guid>
     <itunes:duration>470</itunes:duration>
   </item>
+
+  <item>
+    <title>الدعوة للخروج</title>
+    <description>تَعَلَّمْ أَنْ تَدْعُوَ صَدِيقًا، وَتَقْبَلَ الدَّعْوَةَ أَوْ تَقْتَرِحَ وَقْتًا آخَرَ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Wed, 16 Dec 2026 02:41:21 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_027_2026-12-16.mp3" length="3610412" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_027_2026-12-16.mp3</guid>
+    <itunes:duration>451</itunes:duration>
+  </item>
 </channel>
 </rss>
