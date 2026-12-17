@@ -267,5 +267,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_027_2026-12-16.mp3</guid>
     <itunes:duration>451</itunes:duration>
   </item>
+
+  <item>
+    <title>الإبلاغ عن طلب خاطئ</title>
+    <description>تَعَلَّمْ أَنْ تَشْرَحَ مُشْكِلَةَ طَلَبٍ وَتَطْلُبَ تَصْحِيحَهُ بِأُسْلُوبٍ مُهَذَّبٍ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Thu, 17 Dec 2026 09:59:02 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_028_2026-12-17.mp3" length="3761132" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_028_2026-12-17.mp3</guid>
+    <itunes:duration>470</itunes:duration>
+  </item>
 </channel>
 </rss>
