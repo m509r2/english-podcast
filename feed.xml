@@ -276,5 +276,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_028_2026-12-17.mp3</guid>
     <itunes:duration>470</itunes:duration>
   </item>
+
+  <item>
+    <title>إرسال طرد بريدي</title>
+    <description>تَعَلَّمْ أَنْ تُرْسِلَ طَرْدًا وَتَسْأَلَ عَنِ التَّكْلِفَةِ وَالتَّتَبُّعِ. أَرْبَعُ كَلِمَاتٍ، وَسِتُّ جُمَلٍ، وَحِوَارٌ، وَثَلَاثَةُ أَسْئِلَةٍ لِلتَّدَرُّبِ.</description>
+    <pubDate>Fri, 18 Dec 2026 09:43:49 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_029_2026-12-18.mp3" length="3670700" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_029_2026-12-18.mp3</guid>
+    <itunes:duration>458</itunes:duration>
+  </item>
 </channel>
 </rss>
