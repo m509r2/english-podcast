@@ -294,5 +294,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_030_2026-12-20.mp3</guid>
     <itunes:duration>459</itunes:duration>
   </item>
+
+  <item>
+    <title>استعارة كتاب من المكتبة</title>
+    <description>تتعلم كيف تستعير كتابًا وتسأل عن موعد إعادته أو تمديد الاستعارة.</description>
+    <pubDate>Mon, 21 Dec 2026 10:44:44 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_031_2026-12-21.mp3" length="3777452" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_031_2026-12-21.mp3</guid>
+    <itunes:duration>472</itunes:duration>
+  </item>
 </channel>
 </rss>
