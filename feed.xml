@@ -303,5 +303,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_031_2026-12-21.mp3</guid>
     <itunes:duration>472</itunes:duration>
   </item>
+
+  <item>
+    <title>في قسم المفقودات</title>
+    <description>تتعلم كيف تبلغ عن غرض ضائع وتصفه وتسأل عن استلامه.</description>
+    <pubDate>Tue, 22 Dec 2026 10:22:53 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_032_2026-12-22.mp3" length="3724844" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_032_2026-12-22.mp3</guid>
+    <itunes:duration>465</itunes:duration>
+  </item>
 </channel>
 </rss>
