@@ -31,3 +31,4 @@ at-the-laundromat
 at-the-library
 lost-and-found-desk
 at-the-barbershop
+wifi-connection-help
