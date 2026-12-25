@@ -330,5 +330,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_034_2026-12-24.mp3</guid>
     <itunes:duration>458</itunes:duration>
   </item>
+
+  <item>
+    <title>إيجاد موقف للسيارة</title>
+    <description>تتعلم كيف تتأكد من السماح بالوقوف وتسأل عن المدة والدفع.</description>
+    <pubDate>Fri, 25 Dec 2026 10:42:11 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_035_2026-12-25.mp3" length="3781484" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_035_2026-12-25.mp3</guid>
+    <itunes:duration>472</itunes:duration>
+  </item>
 </channel>
 </rss>
