@@ -339,5 +339,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_035_2026-12-25.mp3</guid>
     <itunes:duration>472</itunes:duration>
   </item>
+
+  <item>
+    <title>شراء تذكرة السينما</title>
+    <description>تتعلم كيف تسأل عن العرض القادم وتختار مقعدًا وتعرف مكان القاعة.</description>
+    <pubDate>Sat, 26 Dec 2026 10:09:44 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_036_2026-12-26.mp3" length="3821996" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_036_2026-12-26.mp3</guid>
+    <itunes:duration>477</itunes:duration>
+  </item>
 </channel>
 </rss>

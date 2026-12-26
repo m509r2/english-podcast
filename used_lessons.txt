@@ -33,3 +33,4 @@ lost-and-found-desk
 at-the-barbershop
 wifi-connection-help
 parking-your-car
+at-the-cinema
