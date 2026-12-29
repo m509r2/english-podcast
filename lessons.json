@@ -4014,5 +4014,817 @@
     ],
     "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
     "tashkeel": true
+  },
+  {
+    "id": "at-the-print-shop",
+    "version": 2,
+    "topic": "Printing a document",
+    "topic_ar": "طِبَاعَةُ مُسْتَنَدٍ",
+    "goal_ar": "بِنِهَايَةِ هَذِهِ الْحَلْقَةِ سَتَسْتَطِيعُ طَلَبَ طِبَاعَةِ مَلَفٍّ وَتَحْدِيدَ الْعَدَدِ وَالنَّوْعِ.",
+    "description": "تعلّم طلب طباعة ملف وتحديد النسخ والألوان والوجهين.",
+    "vocab": [
+      {
+        "en": "Document",
+        "ar": "مُسْتَنَدٌ."
+      },
+      {
+        "en": "Copy",
+        "ar": "نُسْخَةٌ."
+      },
+      {
+        "en": "Double-sided",
+        "ar": "مَطْبُوعٌ عَلَى الْوَجْهَيْنِ."
+      },
+      {
+        "en": "Page",
+        "ar": "صَفْحَةٌ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "لَدَيْكَ مَلَفٌّ فِي هَاتِفِكَ.",
+        "en": "Can you print this file for me?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ طِبَاعَةُ هَذَا الْمَلَفِّ لِي؟",
+        "tip_ar": "تَطْلُبُ الْخِدْمَةَ بِأُسْلُوبٍ مُهَذَّبٍ."
+      },
+      {
+        "situation_ar": "تُرِيدُ ثَلَاثَ نُسَخٍ.",
+        "en": "I'd like three copies, please.",
+        "meaning_ar": "أُرِيدُ ثَلَاثَ نُسَخٍ، مِنْ فَضْلِكَ.",
+        "tip_ar": "غَيِّرِ الْعَدَدَ حَسَبَ حَاجَتِكَ."
+      },
+      {
+        "situation_ar": "لَا تَحْتَاجُ إِلَى أَلْوَانٍ.",
+        "en": "Black and white is fine.",
+        "meaning_ar": "الطِّبَاعَةُ بِالْأَسْوَدِ وَالْأَبْيَضِ تُنَاسِبُنِي.",
+        "tip_ar": "هَذَا اخْتِيَارٌ لِأَلْوَانِ الطِّبَاعَةِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ الطِّبَاعَةَ عَلَى وَجْهَيِ الْوَرَقَةِ.",
+        "en": "Can you print it double-sided?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ طِبَاعَتُهُ عَلَى الْوَجْهَيْنِ؟",
+        "tip_ar": "الْخِيَارُ يُوَفِّرُ الْوَرَقَ."
+      },
+      {
+        "situation_ar": "تَسْأَلُ عَنْ سِعْرِ الصَّفْحَةِ.",
+        "en": "How much is it per page?",
+        "meaning_ar": "كَمْ سِعْرُ الصَّفْحَةِ الْوَاحِدَةِ؟",
+        "tip_ar": "آخِرُ الْعِبَارَةِ يُحَدِّدُ وَحْدَةَ السِّعْرِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ مَوْعِدِ الاسْتِلَامِ.",
+        "en": "When will it be ready?",
+        "meaning_ar": "مَتَى سَيَكُونُ جَاهِزًا؟",
+        "tip_ar": "تَسْتَخْدِمُهَا لِلسُّؤَالِ عَنْ وَقْتِ الْجَاهِزِيَّةِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "Can you print this file for me?"
+      },
+      {
+        "speaker": "F",
+        "en": "Sure. How many copies do you need?"
+      },
+      {
+        "speaker": "M",
+        "en": "I'd like three copies, please. Black and white is fine."
+      },
+      {
+        "speaker": "F",
+        "en": "Do you want single-sided or double-sided?"
+      },
+      {
+        "speaker": "M",
+        "en": "Can you print it double-sided?"
+      },
+      {
+        "speaker": "F",
+        "en": "Of course. It's one riyal per page."
+      },
+      {
+        "speaker": "M",
+        "en": "When will it be ready?"
+      },
+      {
+        "speaker": "F",
+        "en": "In about five minutes."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ يُمْكِنُكَ طِبَاعَةُ هَذَا الْمَلَفِّ لِي؟",
+        "answer_en": "Can you print this file for me?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: أُرِيدُ ثَلَاثَ نُسَخٍ، مِنْ فَضْلِكَ.",
+        "answer_en": "I'd like three copies, please."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: مَتَى سَيَكُونُ جَاهِزًا؟",
+        "answer_en": "When will it be ready?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "buying-fresh-produce",
+    "version": 2,
+    "topic": "Buying fresh produce",
+    "topic_ar": "شِرَاءُ الْخُضْرَوَاتِ وَالْفَوَاكِهِ",
+    "goal_ar": "سَتَتَعَلَّمُ السُّؤَالَ عَنْ سِعْرِ الْكِيلُو وَاخْتِيَارَ الْكَمِّيَّةِ وَالْفَاكِهَةِ الْمُنَاسِبَةِ.",
+    "description": "تعلّم اختيار الفاكهة والخضار والسؤال عن السعر والوزن.",
+    "vocab": [
+      {
+        "en": "Ripe",
+        "ar": "نَاضِجٌ."
+      },
+      {
+        "en": "Fresh",
+        "ar": "طَازَجٌ."
+      },
+      {
+        "en": "Half a kilo",
+        "ar": "نِصْفُ كِيلُوغْرَامٍ."
+      },
+      {
+        "en": "Weigh",
+        "ar": "يَزِنُ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ سِعْرِ التُّفَّاحِ.",
+        "en": "How much are the apples per kilo?",
+        "meaning_ar": "كَمْ سِعْرُ كِيلُوغْرَامٍ مِنَ التُّفَّاحِ؟",
+        "tip_ar": "نَسْأَلُ عَنِ السِّعْرِ حَسَبَ الْوَزْنِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ كَمِّيَّةً صَغِيرَةً مِنَ الْعِنَبِ.",
+        "en": "I'd like half a kilo of grapes.",
+        "meaning_ar": "أُرِيدُ نِصْفَ كِيلُوغْرَامٍ مِنَ الْعِنَبِ.",
+        "tip_ar": "تَضَعُ اسْمَ مَا تَشْتَرِيهِ فِي آخِرِ الْجُمْلَةِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ أَنْ تَأْكُلَ الْمَانْجُو الْيَوْمَ.",
+        "en": "Are these mangoes ripe?",
+        "meaning_ar": "هَلْ حَبَّاتُ الْمَانْجُو هَذِهِ نَاضِجَةٌ؟",
+        "tip_ar": "النُّضْجُ يَعْنِي أَنَّهَا جَاهِزَةٌ لِلْأَكْلِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ خُضْرَوَاتٍ طَازَجَةً.",
+        "en": "Are these tomatoes fresh?",
+        "meaning_ar": "هَلْ هَذِهِ الطَّمَاطِمُ طَازَجَةٌ؟",
+        "tip_ar": "تَسْأَلُ عَنْ حَالَةِ الطَّعَامِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ أَنْ يَزِنَ الْبَائِعُ مَا اخْتَرْتَ.",
+        "en": "Could you weigh these for me?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ وَزْنُ هَذِهِ لِي؟",
+        "tip_ar": "صِيغَةٌ مُهَذَّبَةٌ لِطَلَبِ الْوَزْنِ."
+      },
+      {
+        "situation_ar": "اخْتَرْتَ كُلَّ مَا تَحْتَاجُ إِلَيْهِ.",
+        "en": "How much is that altogether?",
+        "meaning_ar": "كَمِ الْمَبْلَغُ الإِجْمَالِيُّ؟",
+        "tip_ar": "تَسْأَلُ عَنِ الْمَجْمُوعِ، لَا عَنْ سِعْرِ صِنْفٍ وَاحِدٍ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "How much are the apples per kilo?"
+      },
+      {
+        "speaker": "F",
+        "en": "Five riyals per kilo."
+      },
+      {
+        "speaker": "M",
+        "en": "Are these mangoes ripe?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes, they're ready to eat."
+      },
+      {
+        "speaker": "M",
+        "en": "I'd like half a kilo of grapes, too."
+      },
+      {
+        "speaker": "F",
+        "en": "No problem. Anything else?"
+      },
+      {
+        "speaker": "M",
+        "en": "That's all. How much is that altogether?"
+      },
+      {
+        "speaker": "F",
+        "en": "Twelve riyals."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: كَمْ سِعْرُ كِيلُوغْرَامٍ مِنَ التُّفَّاحِ؟",
+        "answer_en": "How much are the apples per kilo?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ حَبَّاتُ الْمَانْجُو هَذِهِ نَاضِجَةٌ؟",
+        "answer_en": "Are these mangoes ripe?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: كَمِ الْمَبْلَغُ الإِجْمَالِيُّ؟",
+        "answer_en": "How much is that altogether?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "at-the-tailor",
+    "version": 2,
+    "topic": "Getting clothes altered",
+    "topic_ar": "تَعْدِيلُ الْمَلَابِسِ عِنْدَ الْخَيَّاطِ",
+    "goal_ar": "سَتَتَعَلَّمُ طَلَبَ تَقْصِيرِ الْمَلَابِسِ وَتَوْضِيحَ الْمَقَاسِ.",
+    "description": "تعلّم شرح مشكلة المقاس وطلب تعديل الملابس.",
+    "vocab": [
+      {
+        "en": "Tailor",
+        "ar": "خَيَّاطٌ."
+      },
+      {
+        "en": "Sleeve",
+        "ar": "كُمٌّ."
+      },
+      {
+        "en": "Loose",
+        "ar": "وَاسِعٌ."
+      },
+      {
+        "en": "Tight",
+        "ar": "ضَيِّقٌ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "بِنْطَالُكَ أَطْوَلُ مِنَ اللَّازِمِ.",
+        "en": "These trousers are too long.",
+        "meaning_ar": "هَذَا الْبِنْطَالُ طَوِيلٌ أَكْثَرَ مِنَ اللَّازِمِ.",
+        "tip_ar": "تَسْتَخْدِمُ هَذِهِ الصِّفَةَ لِوَصْفِ الْمُشْكِلَةِ."
+      },
+      {
+        "situation_ar": "أَكْمَامُ الْقَمِيصِ طَوِيلَةٌ.",
+        "en": "Could you shorten the sleeves?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ تَقْصِيرُ الْأَكْمَامِ؟",
+        "tip_ar": "تَطْلُبُ تَعْدِيلَ طُولِ الْأَكْمَامِ."
+      },
+      {
+        "situation_ar": "الْقَمِيصُ ضَيِّقٌ جِدًّا.",
+        "en": "It's too tight around the shoulders.",
+        "meaning_ar": "إِنَّهُ ضَيِّقٌ جِدًّا حَوْلَ الْكَتِفَيْنِ.",
+        "tip_ar": "تَحْدِيدُ الْمَكَانِ يُسَاعِدُ الْخَيَّاطَ."
+      },
+      {
+        "situation_ar": "تُرِيدُ قِيَاسَ الْمَلَابِسِ بَعْدَ التَّعْدِيلِ.",
+        "en": "Can I try it on?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي تَجْرِبَةُ ارْتِدَائِهِ؟",
+        "tip_ar": "تَسْأَلُ عَنْ تَجْرِبَةِ الْمَلْبَسِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ تَكْلِفَةِ التَّعْدِيلِ.",
+        "en": "How much will the alteration cost?",
+        "meaning_ar": "كَمْ سَيُكَلِّفُ التَّعْدِيلُ؟",
+        "tip_ar": "تَعَرَّفْ عَلَى السِّعْرِ قَبْلَ الْمُوَافَقَةِ."
+      },
+      {
+        "situation_ar": "تَحْتَاجُ إِلَى الْمَلَابِسِ غَدًا.",
+        "en": "Can I pick it up tomorrow?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي اسْتِلَامُهُ غَدًا؟",
+        "tip_ar": "تَسْأَلُ عَنْ مَوْعِدِ اسْتِلَامِ الْمَلْبَسِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "These trousers are too long."
+      },
+      {
+        "speaker": "F",
+        "en": "Let me check the length."
+      },
+      {
+        "speaker": "M",
+        "en": "Can I try them on?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes, the fitting room is over there."
+      },
+      {
+        "speaker": "M",
+        "en": "How much will the alteration cost?"
+      },
+      {
+        "speaker": "F",
+        "en": "Twenty riyals."
+      },
+      {
+        "speaker": "M",
+        "en": "Can I pick them up tomorrow?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes, after noon."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَذَا الْبِنْطَالُ طَوِيلٌ أَكْثَرَ مِنَ اللَّازِمِ.",
+        "answer_en": "These trousers are too long."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: كَمْ سَيُكَلِّفُ التَّعْدِيلُ؟",
+        "answer_en": "How much will the alteration cost?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ يُمْكِنُنِي اسْتِلَامُهُ غَدًا؟",
+        "answer_en": "Can I pick it up tomorrow?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "at-the-phone-repair-shop",
+    "version": 2,
+    "topic": "Getting a phone repaired",
+    "topic_ar": "إِصْلَاحُ الْهَاتِفِ",
+    "goal_ar": "سَتَتَعَلَّمُ وَصْفَ الْعُطْلِ وَالسُّؤَالَ عَنِ التَّكْلِفَةِ وَمُدَّةِ الإِصْلَاحِ.",
+    "description": "تعلّم شرح أعطال الهاتف والسؤال عن التشخيص والتكلفة.",
+    "vocab": [
+      {
+        "en": "Screen",
+        "ar": "شَاشَةٌ."
+      },
+      {
+        "en": "Battery",
+        "ar": "بَطَّارِيَّةٌ."
+      },
+      {
+        "en": "Charge",
+        "ar": "يَشْحَنُ."
+      },
+      {
+        "en": "Estimate",
+        "ar": "تَقْدِيرٌ لِلتَّكْلِفَةِ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "هَاتِفُكَ لَا يَشْحَنُ.",
+        "en": "My phone won't charge.",
+        "meaning_ar": "هَاتِفِي لَا يَشْحَنُ.",
+        "tip_ar": "تَصِفُ الْعُطْلَ دُونَ تَخْمِينِ سَبَبِهِ."
+      },
+      {
+        "situation_ar": "سَقَطَ الْهَاتِفُ وَتَشَقَّقَتْ شَاشَتُهُ.",
+        "en": "The screen is cracked.",
+        "meaning_ar": "الشَّاشَةُ مُتَشَقِّقَةٌ.",
+        "tip_ar": "الْجُمْلَةُ تَصِفُ تَلَفًا فِي الشَّاشَةِ."
+      },
+      {
+        "situation_ar": "تَنْفَدُ الْبَطَّارِيَّةُ خِلَالَ سَاعَةٍ.",
+        "en": "The battery drains very quickly.",
+        "meaning_ar": "تَنْفَدُ الْبَطَّارِيَّةُ بِسُرْعَةٍ كَبِيرَةٍ.",
+        "tip_ar": "تَصِفُ سُرْعَةَ نَفَادِ الشَّحْنِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ فَحْصَ الْهَاتِفِ قَبْلَ الإِصْلَاحِ.",
+        "en": "Can you check what's wrong?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ مَعْرِفَةُ مَا بِهِ مِنْ عُطْلٍ؟",
+        "tip_ar": "تَطْلُبُ تَشْخِيصَ الْمُشْكِلَةِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ تَقْدِيرَ السِّعْرِ قَبْلَ أَيِّ إِصْلَاحٍ.",
+        "en": "Can I get an estimate first?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى تَقْدِيرٍ لِلتَّكْلِفَةِ أَوَّلًا؟",
+        "tip_ar": "تَطْلُبُ مَعْرِفَةَ التَّكْلِفَةِ الْمُتَوَقَّعَةِ."
+      },
+      {
+        "situation_ar": "تَحْتَاجُ إِلَى الْهَاتِفِ لِلْعَمَلِ.",
+        "en": "How long will the repair take?",
+        "meaning_ar": "كَمْ سَيَسْتَغْرِقُ الإِصْلَاحُ؟",
+        "tip_ar": "تَسْأَلُ عَنِ الْمُدَّةِ، لَا عَنِ السِّعْرِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "My phone won't charge."
+      },
+      {
+        "speaker": "F",
+        "en": "Does it happen with every charger?"
+      },
+      {
+        "speaker": "M",
+        "en": "Yes. Can you check what's wrong?"
+      },
+      {
+        "speaker": "F",
+        "en": "Sure. We'll inspect it first."
+      },
+      {
+        "speaker": "M",
+        "en": "Can I get an estimate first?"
+      },
+      {
+        "speaker": "F",
+        "en": "Of course. We'll call you before any repair."
+      },
+      {
+        "speaker": "M",
+        "en": "How long will the repair take?"
+      },
+      {
+        "speaker": "F",
+        "en": "We'll tell you once we've checked it."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَاتِفِي لَا يَشْحَنُ.",
+        "answer_en": "My phone won't charge."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى تَقْدِيرٍ لِلتَّكْلِفَةِ أَوَّلًا؟",
+        "answer_en": "Can I get an estimate first?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: كَمْ سَيَسْتَغْرِقُ الإِصْلَاحُ؟",
+        "answer_en": "How long will the repair take?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "exchanging-currency",
+    "version": 2,
+    "topic": "Exchanging money",
+    "topic_ar": "تَبْدِيلُ الْعُمْلَاتِ",
+    "goal_ar": "سَتَتَعَلَّمُ طَلَبَ تَحْوِيلِ عُمْلَةٍ وَالسُّؤَالَ عَنِ السِّعْرِ وَالرُّسُومِ.",
+    "description": "تعلّم التعامل مع محل الصرافة ومعرفة المبلغ النهائي.",
+    "vocab": [
+      {
+        "en": "Currency",
+        "ar": "عُمْلَةٌ."
+      },
+      {
+        "en": "Exchange rate",
+        "ar": "سِعْرُ الصَّرْفِ."
+      },
+      {
+        "en": "Fee",
+        "ar": "رَسْمٌ."
+      },
+      {
+        "en": "Receipt",
+        "ar": "إِيصَالٌ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "مَعَكَ رِيَالَاتٌ وَتُرِيدُ يُورُوهَاتٍ.",
+        "en": "I'd like to exchange riyals for euros.",
+        "meaning_ar": "أُرِيدُ تَحْوِيلَ الرِّيَالَاتِ إِلَى يُورُوهَاتٍ.",
+        "tip_ar": "ذَكَرْنَا الْعُمْلَةَ الَّتِي مَعَكَ ثُمَّ الْعُمْلَةَ الْمَطْلُوبَةَ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ سِعْرِ الصَّرْفِ.",
+        "en": "What's today's exchange rate?",
+        "meaning_ar": "مَا سِعْرُ الصَّرْفِ الْيَوْمَ؟",
+        "tip_ar": "السُّؤَالُ عَنِ السِّعْرِ الْحَالِيِّ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ الرُّسُومِ.",
+        "en": "Is there a service fee?",
+        "meaning_ar": "هَلْ تُوجَدُ رُسُومُ خِدْمَةٍ؟",
+        "tip_ar": "اسْأَلْ عَنِ الرُّسُومِ قَبْلَ تَبْدِيلِ النُّقُودِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ صَافِي الْمَبْلَغِ.",
+        "en": "How much will I receive in total?",
+        "meaning_ar": "كَمْ سَأَسْتَلِمُ فِي الْمَجْمُوعِ؟",
+        "tip_ar": "تَسْأَلُ عَنِ الْمَبْلَغِ الَّذِي سَتَحْصُلُ عَلَيْهِ."
+      },
+      {
+        "situation_ar": "تُفَضِّلُ الْأَوْرَاقَ النَّقْدِيَّةَ الصَّغِيرَةَ.",
+        "en": "Could I have some smaller notes?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى بَعْضِ الْأَوْرَاقِ النَّقْدِيَّةِ الْأَصْغَرِ؟",
+        "tip_ar": "تَسْأَلُ عَنْ فِئَاتٍ نَقْدِيَّةٍ أَصْغَرَ."
+      },
+      {
+        "situation_ar": "انْتَهَتْ عَمَلِيَّةُ الصَّرْفِ.",
+        "en": "Could I have a receipt, please?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي الْحُصُولُ عَلَى إِيصَالٍ، مِنْ فَضْلِكَ؟",
+        "tip_ar": "تَحْفَظُ الإِيصَالَ لِمُرَاجَعَةِ الْعَمَلِيَّةِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "I'd like to exchange riyals for euros."
+      },
+      {
+        "speaker": "F",
+        "en": "Certainly. How much would you like to exchange?"
+      },
+      {
+        "speaker": "M",
+        "en": "Five hundred riyals. What's today's exchange rate?"
+      },
+      {
+        "speaker": "F",
+        "en": "I'll show you the rate on the screen."
+      },
+      {
+        "speaker": "M",
+        "en": "Is there a service fee?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes. It's included in the total shown here."
+      },
+      {
+        "speaker": "M",
+        "en": "Could I have a receipt, please?"
+      },
+      {
+        "speaker": "F",
+        "en": "Of course. Here you are."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: أُرِيدُ تَحْوِيلَ الرِّيَالَاتِ إِلَى يُورُوهَاتٍ.",
+        "answer_en": "I'd like to exchange riyals for euros."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ تُوجَدُ رُسُومُ خِدْمَةٍ؟",
+        "answer_en": "Is there a service fee?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: كَمْ سَأَسْتَلِمُ فِي الْمَجْمُوعِ؟",
+        "answer_en": "How much will I receive in total?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "renting-a-bicycle",
+    "version": 2,
+    "topic": "Renting a bicycle",
+    "topic_ar": "اسْتِئْجَارُ دَرَّاجَةٍ",
+    "goal_ar": "سَتَتَعَلَّمُ السُّؤَالَ عَنْ مُدَّةِ الإِيجَارِ وَالسِّعْرِ وَإِعَادَةِ الدَّرَّاجَةِ.",
+    "description": "تعلّم استئجار دراجة والسؤال عن الخوذة والوديعة ووقت الإرجاع.",
+    "vocab": [
+      {
+        "en": "Rent",
+        "ar": "يَسْتَأْجِرُ."
+      },
+      {
+        "en": "Helmet",
+        "ar": "خُوذَةٌ."
+      },
+      {
+        "en": "Deposit",
+        "ar": "مَبْلَغُ تَأْمِينٍ."
+      },
+      {
+        "en": "Return",
+        "ar": "يُعِيدُ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "تُرِيدُ جَوْلَةً بِالدَّرَّاجَةِ.",
+        "en": "I'd like to rent a bicycle.",
+        "meaning_ar": "أُرِيدُ اسْتِئْجَارَ دَرَّاجَةٍ.",
+        "tip_ar": "تَسْتَخْدِمُهَا عِنْدَ مَحَلِّ التَّأْجِيرِ."
+      },
+      {
+        "situation_ar": "تُرِيدُهَا لِسَاعَتَيْنِ.",
+        "en": "Can I rent it for two hours?",
+        "meaning_ar": "هَلْ يُمْكِنُنِي اسْتِئْجَارُهَا لِمُدَّةِ سَاعَتَيْنِ؟",
+        "tip_ar": "تَحْدِيدُ الْمُدَّةِ مَهَمٌّ عِنْدَ الإِيجَارِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ الْحُصُولَ عَلَى خُوذَةٍ.",
+        "en": "Is a helmet included?",
+        "meaning_ar": "هَلِ الْخُوذَةُ مُتَضَمَّنَةٌ فِي السِّعْرِ؟",
+        "tip_ar": "تَسْأَلُ عَمَّا يَشْمَلُهُ السِّعْرُ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ شَرْطِ التَّأْمِينِ.",
+        "en": "Do I need to pay a deposit?",
+        "meaning_ar": "هَلْ يَجِبُ عَلَيَّ دَفْعُ مَبْلَغِ تَأْمِينٍ؟",
+        "tip_ar": "تَسْأَلُ عَنْ مَبْلَغٍ إِضَافِيٍّ قَدْ يُسْتَرَدُّ."
+      },
+      {
+        "situation_ar": "الْمَقْعَدُ مُنْخَفِضٌ جِدًّا.",
+        "en": "Could you raise the seat a little?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ رَفْعُ الْمَقْعَدِ قَلِيلًا؟",
+        "tip_ar": "تَطْلُبُ تَعْدِيلَ ارْتِفَاعِ الْمَقْعَدِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ وَقْتِ الإِرْجَاعِ.",
+        "en": "What time do I need to return it?",
+        "meaning_ar": "فِي أَيِّ سَاعَةٍ يَجِبُ عَلَيَّ إِعَادَتُهَا؟",
+        "tip_ar": "تَسْأَلُ عَنْ آخِرِ وَقْتٍ لِلإِعَادَةِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "I'd like to rent a bicycle."
+      },
+      {
+        "speaker": "F",
+        "en": "Sure. For how long?"
+      },
+      {
+        "speaker": "M",
+        "en": "Can I rent it for two hours?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes. That will be twenty riyals."
+      },
+      {
+        "speaker": "M",
+        "en": "Is a helmet included?"
+      },
+      {
+        "speaker": "F",
+        "en": "Yes, it comes with the rental."
+      },
+      {
+        "speaker": "M",
+        "en": "What time do I need to return it?"
+      },
+      {
+        "speaker": "F",
+        "en": "By four o'clock, please."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: أُرِيدُ اسْتِئْجَارَ دَرَّاجَةٍ.",
+        "answer_en": "I'd like to rent a bicycle."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلِ الْخُوذَةُ مُتَضَمَّنَةٌ فِي السِّعْرِ؟",
+        "answer_en": "Is a helmet included?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: فِي أَيِّ سَاعَةٍ يَجِبُ عَلَيَّ إِعَادَتُهَا؟",
+        "answer_en": "What time do I need to return it?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
+  },
+  {
+    "id": "at-a-job-interview",
+    "version": 2,
+    "topic": "Introducing yourself in an interview",
+    "topic_ar": "التَّعْرِيفُ بِالنَّفْسِ فِي مُقَابَلَةِ عَمَلٍ",
+    "goal_ar": "سَتَتَعَلَّمُ تَقْدِيمَ نَفْسِكَ وَوَصْفَ خِبْرَتِكَ وَطَلَبَ تَوْضِيحِ السُّؤَالِ.",
+    "description": "تعلّم جملًا عملية لمقابلة عمل قصيرة، دون حفظ إجابات لا تنطبق عليك.",
+    "vocab": [
+      {
+        "en": "Experience",
+        "ar": "خِبْرَةٌ."
+      },
+      {
+        "en": "Skills",
+        "ar": "مَهَارَاتٌ."
+      },
+      {
+        "en": "Position",
+        "ar": "وَظِيفَةٌ مُحَدَّدَةٌ."
+      },
+      {
+        "en": "Strength",
+        "ar": "نُقْطَةُ قُوَّةٍ."
+      }
+    ],
+    "sentences": [
+      {
+        "situation_ar": "دَخَلْتَ الْمُقَابَلَةَ وَتُرِيدُ شُكْرَ الْمُقَابِلِ.",
+        "en": "Thank you for meeting with me.",
+        "meaning_ar": "شُكْرًا لَكَ عَلَى لِقَائِي.",
+        "tip_ar": "بِدَايَةٌ مُهَذَّبَةٌ قَبْلَ التَّعْرِيفِ بِنَفْسِكَ."
+      },
+      {
+        "situation_ar": "تُرِيدُ وَصْفَ مَهَارَتِكَ فِي اسْتِخْدَامِ الْحَاسُوبِ، إِنْ كَانَتْ تَنْطَبِقُ عَلَيْكَ.",
+        "en": "I'm comfortable using computers.",
+        "meaning_ar": "أَنَا مُرْتَاحٌ فِي اسْتِخْدَامِ الْحَوَاسِيبِ.",
+        "tip_ar": "اسْتَبْدِلِ الْمَهَارَةَ بِمَا تَتْقِنُهُ فِعْلًا."
+      },
+      {
+        "situation_ar": "تُرِيدُ التَّعْبِيرَ عَنْ رَغْبَتِكَ فِي التَّعَلُّمِ.",
+        "en": "I'm eager to learn new skills.",
+        "meaning_ar": "أَنَا مُتَحَمِّسٌ لِتَعَلُّمِ مَهَارَاتٍ جَدِيدَةٍ.",
+        "tip_ar": "تُعَبِّرُ عَنِ الرَّغْبَةِ فِي التَّطَوُّرِ."
+      },
+      {
+        "situation_ar": "لَمْ تَفْهَمِ السُّؤَالَ جَيِّدًا.",
+        "en": "Could you rephrase the question?",
+        "meaning_ar": "هَلْ يُمْكِنُكَ صِيَاغَةُ السُّؤَالِ بِطَرِيقَةٍ أُخْرَى؟",
+        "tip_ar": "تَطْلُبُ تَغْيِيرَ صِيَاغَةِ السُّؤَالِ."
+      },
+      {
+        "situation_ar": "تُرِيدُ مَعْرِفَةَ مَهَامِّ الْوَظِيفَةِ.",
+        "en": "What would my main responsibilities be?",
+        "meaning_ar": "مَا مَسْؤُولِيَّاتِي الرَّئِيسِيَّةُ؟",
+        "tip_ar": "تَسْأَلُ عَنِ الْمَهَامِّ الْيَوْمِيَّةِ."
+      },
+      {
+        "situation_ar": "انْتَهَتِ الْمُقَابَلَةُ وَتُرِيدُ مَعْرِفَةَ الْخُطْوَةِ التَّالِيَةِ.",
+        "en": "What are the next steps?",
+        "meaning_ar": "مَا الْخُطُوَاتُ التَّالِيَةُ؟",
+        "tip_ar": "سُؤَالٌ مُفِيدٌ فِي نِهَايَةِ الْمُقَابَلَةِ."
+      }
+    ],
+    "dialogue_intro_ar": "وَالْآنَ اسْتَمِعْ إِلَى الْحِوَارِ، وَحَاوِلْ أَنْ تَلْتَقِطَ جُمْلَةً مِمَّا تَعَلَّمْتَ.",
+    "dialogue": [
+      {
+        "speaker": "M",
+        "en": "Thank you for meeting with me."
+      },
+      {
+        "speaker": "F",
+        "en": "You're welcome. Tell me about your skills."
+      },
+      {
+        "speaker": "M",
+        "en": "I'm comfortable using computers, and I'm eager to learn new skills."
+      },
+      {
+        "speaker": "F",
+        "en": "What kind of work do you enjoy?"
+      },
+      {
+        "speaker": "M",
+        "en": "Could you rephrase the question?"
+      },
+      {
+        "speaker": "F",
+        "en": "Sure. What tasks do you like doing?"
+      },
+      {
+        "speaker": "M",
+        "en": "I enjoy helping people solve problems. What would my main responsibilities be?"
+      },
+      {
+        "speaker": "F",
+        "en": "You'll help customers and keep records."
+      }
+    ],
+    "dialogue_outro_ar": "اسْتَمِعْ مَرَّةً أُخْرَى، وَرَدِّدْ جُمْلَةً وَاحِدَةً وَرَاءَ الْمُتَحَدِّثِ.",
+    "quiz": [
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: شُكْرًا لَكَ عَلَى لِقَائِي.",
+        "answer_en": "Thank you for meeting with me."
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: هَلْ يُمْكِنُكَ صِيَاغَةُ السُّؤَالِ بِطَرِيقَةٍ أُخْرَى؟",
+        "answer_en": "Could you rephrase the question?"
+      },
+      {
+        "prompt_ar": "كَيْفَ تَقُولُ بِالْإِنْجِلِيزِيَّةِ: مَا الْخُطُوَاتُ التَّالِيَةُ؟",
+        "answer_en": "What are the next steps?"
+      }
+    ],
+    "outro_ar": "أَحْسَنْتَ! اخْتَرْ جُمْلَةً مِنَ الْحَلْقَةِ وَقُلْهَا مِنَ الذَّاكِرَةِ. إِلَى اللِّقَاءِ!",
+    "tashkeel": true
   }
 ]
