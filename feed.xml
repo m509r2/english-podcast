@@ -357,5 +357,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_037_2026-12-29.mp3</guid>
     <itunes:duration>468</itunes:duration>
   </item>
+
+  <item>
+    <title>شراء الخضروات والفواكه</title>
+    <description>تعلّم اختيار الفاكهة والخضار والسؤال عن السعر والوزن.</description>
+    <pubDate>Wed, 30 Dec 2026 10:53:01 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_038_2026-12-30.mp3" length="3699884" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_038_2026-12-30.mp3</guid>
+    <itunes:duration>462</itunes:duration>
+  </item>
 </channel>
 </rss>
