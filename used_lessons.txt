@@ -36,3 +36,4 @@ parking-your-car
 at-the-cinema
 at-the-print-shop
 buying-fresh-produce
+at-the-tailor

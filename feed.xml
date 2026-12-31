@@ -366,5 +366,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_038_2026-12-30.mp3</guid>
     <itunes:duration>462</itunes:duration>
   </item>
+
+  <item>
+    <title>تعديل الملابس عند الخياط</title>
+    <description>تعلّم شرح مشكلة المقاس وطلب تعديل الملابس.</description>
+    <pubDate>Thu, 31 Dec 2026 11:07:11 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_039_2026-12-31.mp3" length="3613100" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_039_2026-12-31.mp3</guid>
+    <itunes:duration>451</itunes:duration>
+  </item>
 </channel>
 </rss>
