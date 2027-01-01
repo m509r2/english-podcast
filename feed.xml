@@ -375,5 +375,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_039_2026-12-31.mp3</guid>
     <itunes:duration>451</itunes:duration>
   </item>
+
+  <item>
+    <title>إصلاح الهاتف</title>
+    <description>تعلّم شرح أعطال الهاتف والسؤال عن التشخيص والتكلفة.</description>
+    <pubDate>Fri, 01 Jan 2027 11:14:23 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_040_2027-01-01.mp3" length="3669548" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_040_2027-01-01.mp3</guid>
+    <itunes:duration>458</itunes:duration>
+  </item>
 </channel>
 </rss>
