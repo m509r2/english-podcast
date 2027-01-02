@@ -38,3 +38,4 @@ at-the-print-shop
 buying-fresh-produce
 at-the-tailor
 at-the-phone-repair-shop
+exchanging-currency

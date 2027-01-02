@@ -384,5 +384,14 @@
     <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_040_2027-01-01.mp3</guid>
     <itunes:duration>458</itunes:duration>
   </item>
+
+  <item>
+    <title>تبديل العملات</title>
+    <description>تعلّم التعامل مع محل الصرافة ومعرفة المبلغ النهائي.</description>
+    <pubDate>Sat, 02 Jan 2027 10:30:06 +0000</pubDate>
+    <enclosure url="https://m509r2.github.io/english-podcast/episodes/episode_041_2027-01-02.mp3" length="3873644" type="audio/mpeg"/>
+    <guid isPermaLink="true">https://m509r2.github.io/english-podcast/episodes/episode_041_2027-01-02.mp3</guid>
+    <itunes:duration>484</itunes:duration>
+  </item>
 </channel>
 </rss>
